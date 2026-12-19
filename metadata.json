@@ -1,0 +1,6 @@
+{
+  "name": "Data Agent Platform",
+  "description": "Multi-agent A2A data platform with LangGraph-style Insights loop, SQL Analyst, Excel Profiler, Dashboard Studio, and LLM-as-Judge verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
